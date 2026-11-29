@@ -62,7 +62,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 7,
-    name: 'Anjo Gabriel com vela LED',
+    name: 'São Miguel Arcanjo com vela LED',
     category: 'Religiosos',
     description: 'Estátua de anjo sobre base decorativa com vela LED.',
     image: 'produtos/produto-07.png',
