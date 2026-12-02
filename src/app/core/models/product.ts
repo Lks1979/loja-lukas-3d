@@ -62,7 +62,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 7,
-    name: 'São Miguel Arcanjo com vela LED',
+    name: 'Anjo Gabriel com vela LED',
     category: 'Religiosos',
     description: 'Estátua de anjo sobre base decorativa com vela LED.',
     image: 'produtos/produto-07.png',
@@ -141,13 +141,13 @@ export const PRODUCTS: Product[] = [
     image: 'produtos/Anjo azul com argola dourada.png',
     price: 10.00,
   },
-   {
+  {
     id: 17,
-    name: 'Suporte de óculos de parede',
+    name: 'Chaveiro Coração Vermelho 3D',
     category: 'Acessórios',
-    description: 'Suporte de parede para óculos, disponível em várias cores.',
-    image: 'produtos/Suporte de Óculos de parede.png',
-    price: 2.00,
+    description: 'Chaveiro em formato de coração vermelho impresso em 3D.',
+    image: 'produtos/Chaveiro Coração Vermelho 3D.png',
+    price: 10.00,
   },
   {
     id: 18,
@@ -199,21 +199,12 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 24,
-    name: 'Cruz com Raio Azul',
-    category: 'Religiosos',
-    description: 'Escultura de cruz preta com halo iluminado em azul.',
-    image: 'produtos/Cruz Negra com Halo Azul.png',
-    price: 30.00,
+    name: 'Presépio Iluminado Ore e Confie',
+    category: 'Natal',
+    description: 'Presépio iluminado com vela LED e mensagem “Ore e Confie”.',
+    image: 'produtos/Presépio Iluminado Ore e Confie.png',
+    price: 65.00,
   },
-  {
-    id: 25,
-    name: 'Suporte de celular de parede',
-    category: 'Acessórios',
-    description: 'Suporte de parede para celular, disponível em várias cores.',
-    image: 'produtos/Suporte de celular de Parede.png',
-    price: 11.00,
-  },
-
 ];
 
 export function formatProductPrice(product: Product): string {
