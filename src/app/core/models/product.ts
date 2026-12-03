@@ -205,6 +205,14 @@ export const PRODUCTS: Product[] = [
     image: 'produtos/Presépio Iluminado Ore e Confie.png',
     price: 65.00,
   },
+  {
+    id: 25,
+    name: 'Anjo com base personalizada',
+    category: 'Religiosos',
+    description: 'Anjo decorativo sobre base personalizada com vela iluminada.',
+    image: 'produtos/Anjo Gael com Vela Iluminada.png',
+    price: 30.00,
+  },
 ];
 
 export function formatProductPrice(product: Product): string {
