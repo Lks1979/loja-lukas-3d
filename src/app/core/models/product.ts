@@ -1,21 +1,28 @@
+export type ProductCategory =
+  | 'Natal'
+  | 'Religiosos'
+  | 'Personagens'
+  | 'Acessórios'
+  | 'Decoração';
+
 export interface Product {
-  id: number;
-  name: string;
-  category: string;
-  description: string;
-  image: string;
-  price: number | null;
-  featured?: boolean;
+  readonly id: number;
+  readonly name: string;
+  readonly category: ProductCategory;
+  readonly description: string;
+  readonly image: string;
+  readonly price: number | null;
+  readonly featured?: boolean;
 }
 
-export const PRODUCTS: Product[] = [
+export const PRODUCTS = [
   {
     id: 1,
     name: 'Presépio na árvore com vela LED',
     category: 'Natal',
     description: 'Cena natalina em árvore decorativa, acompanhada de espaço para vela LED.',
     image: 'produtos/produto-01.webp',
-    price: 40.00,
+    price: 40,
     featured: true,
   },
   {
@@ -24,7 +31,7 @@ export const PRODUCTS: Product[] = [
     category: 'Natal',
     description: 'Conjunto decorativo de presépio com base e vela LED.',
     image: 'produtos/produto-02.webp',
-    price: 30.00,
+    price: 30,
   },
   {
     id: 3,
@@ -41,7 +48,7 @@ export const PRODUCTS: Product[] = [
     category: 'Natal',
     description: 'Presépio, árvore verde e vela LED sobre base vermelha.',
     image: 'produtos/produto-04.webp',
-    price: 40.00,
+    price: 40,
     featured: true,
   },
   {
@@ -50,7 +57,7 @@ export const PRODUCTS: Product[] = [
     category: 'Natal',
     description: 'Presépio compacto com vela LED e base vermelha.',
     image: 'produtos/produto-05.png',
-    price: 30.00,
+    price: 30,
   },
   {
     id: 6,
@@ -58,7 +65,7 @@ export const PRODUCTS: Product[] = [
     category: 'Personagens',
     description: 'Figura decorativa verde com braços cruzados.',
     image: 'produtos/produto-06.jpg',
-    price: 25.00,
+    price: 25,
   },
   {
     id: 7,
@@ -66,7 +73,7 @@ export const PRODUCTS: Product[] = [
     category: 'Religiosos',
     description: 'Estátua de anjo sobre base decorativa com vela LED.',
     image: 'produtos/produto-07.png',
-    price: 45.00,
+    price: 45,
     featured: true,
   },
   {
@@ -75,7 +82,7 @@ export const PRODUCTS: Product[] = [
     category: 'Religiosos',
     description: 'Imagem de São Francisco de Assis com animais e vela LED em bandeja azul.',
     image: 'produtos/Altar Azul de São Francisco.png',
-    price: 30.00,
+    price: 30,
   },
   {
     id: 9,
@@ -83,7 +90,7 @@ export const PRODUCTS: Product[] = [
     category: 'Religiosos',
     description: 'Imagem de São Bento com vela LED em bandeja decorativa com oração.',
     image: 'produtos/Devocional São Bento com Vela LED.png',
-    price: 30.00,
+    price: 30,
   },
   {
     id: 10,
@@ -91,7 +98,7 @@ export const PRODUCTS: Product[] = [
     category: 'Religiosos',
     description: 'Imagem de Nossa Senhora do Rosário com vela LED em bandeja vermelha.',
     image: 'produtos/Nossa Senhora do Rosário na Bandeja Vermelha.png',
-    price: 30.00,
+    price: 30,
   },
   {
     id: 11,
@@ -99,7 +106,7 @@ export const PRODUCTS: Product[] = [
     category: 'Religiosos',
     description: 'Oratório decorativo azul e branco com a medalha de São Bento.',
     image: 'produtos/Oratório Azul de São Bento.png',
-    price: 30.00,
+    price: 30,
   },
   {
     id: 12,
@@ -107,7 +114,7 @@ export const PRODUCTS: Product[] = [
     category: 'Decoração',
     description: 'Porta-vela decorativo em espiral com vela de led.',
     image: 'produtos/Porta-vela espiral com luz acolhedora.png',
-    price: 15.00,
+    price: 15,
   },
   {
     id: 13,
@@ -115,7 +122,7 @@ export const PRODUCTS: Product[] = [
     category: 'Personagens',
     description: 'Figura do Homem-Aranha impressa em 3D.',
     image: 'produtos/image_a6775e57.jpg',
-    price: 50.00,
+    price: 50,
   },
   {
     id: 14,
@@ -123,7 +130,7 @@ export const PRODUCTS: Product[] = [
     category: 'Personagens',
     description: 'Figura do Batman impressa em 3D.',
     image: 'produtos/image_f84aa4a6.jpg',
-    price: 45.00,
+    price: 45,
   },
   {
     id: 15,
@@ -131,7 +138,7 @@ export const PRODUCTS: Product[] = [
     category: 'Religiosos',
     description: 'Bandeja decorativa com medalhão de São Bento e vela LED.',
     image: 'produtos/Bandeja Devocional com Medalhão e Vela.png',
-    price: 35.00,
+    price: 35,
   },
   {
     id: 16,
@@ -139,15 +146,7 @@ export const PRODUCTS: Product[] = [
     category: 'Religiosos',
     description: 'Anjo decorativo azul com argola dourada para pendurar.',
     image: 'produtos/Anjo azul com argola dourada.png',
-    price: 10.00,
-  },
-  {
-    id: 17,
-    name: 'Chaveiro Coração Vermelho 3D',
-    category: 'Acessórios',
-    description: 'Chaveiro em formato de coração vermelho impresso em 3D.',
-    image: 'produtos/Chaveiro Coração Vermelho 3D.png',
-    price: 10.00,
+    price: 10,
   },
   {
     id: 18,
@@ -155,7 +154,7 @@ export const PRODUCTS: Product[] = [
     category: 'Acessórios',
     description: 'Chaveiro de cruz branca com a inscrição JESUS.',
     image: 'produtos/Chaveiro Cruz Branca com JESUS.png',
-    price: 10.00,
+    price: 10,
   },
   {
     id: 19,
@@ -163,7 +162,7 @@ export const PRODUCTS: Product[] = [
     category: 'Acessórios',
     description: 'Chaveiro de cruz com a mensagem “Foi por Você!”.',
     image: 'produtos/Chaveiros de Cruz Foi por Você.png',
-    price: 5.00,
+    price: 5,
   },
   {
     id: 20,
@@ -171,7 +170,7 @@ export const PRODUCTS: Product[] = [
     category: 'Religiosos',
     description: 'Medalha de São Bento apresentada em uma caixa de madeira.',
     image: 'produtos/Medalha de São Bento em Caixa de Madeira.png',
-    price: 20.00,
+    price: 20,
   },
   {
     id: 21,
@@ -179,7 +178,7 @@ export const PRODUCTS: Product[] = [
     category: 'Natal',
     description: 'Presépio da Sagrada Família em bandeja com duas velas LED douradas.',
     image: 'produtos/Presépio Elegante com Velas Douradas.png',
-    price: 55.00,
+    price: 55,
   },
   {
     id: 22,
@@ -187,7 +186,7 @@ export const PRODUCTS: Product[] = [
     category: 'Natal',
     description: 'Presépio da Sagrada Família com árvore de Natal dourada e vela LED.',
     image: 'produtos/Presépio Natalino com Árvore Dourada.png',
-    price: 40.00,
+    price: 40,
   },
   {
     id: 23,
@@ -195,7 +194,7 @@ export const PRODUCTS: Product[] = [
     category: 'Religiosos',
     description: 'Porta-vela decorativo da Sagrada Família com vela LED.',
     image: 'produtos/Porta-vela led da Sagrada Família.png',
-    price: 15.00,
+    price: 15,
   },
   {
     id: 24,
@@ -203,7 +202,7 @@ export const PRODUCTS: Product[] = [
     category: 'Natal',
     description: 'Presépio iluminado com vela LED e mensagem “Ore e Confie”.',
     image: 'produtos/Presépio Iluminado Ore e Confie.png',
-    price: 65.00,
+    price: 65,
   },
   {
     id: 25,
@@ -211,12 +210,19 @@ export const PRODUCTS: Product[] = [
     category: 'Religiosos',
     description: 'Anjo decorativo sobre base personalizada com vela iluminada.',
     image: 'produtos/Anjo Gael com Vela Iluminada.png',
-    price: 30.00,
+    price: 30,
   },
-];
+] as const satisfies readonly Product[];
+
+const PRODUCT_PRICE_FORMATTER = new Intl.NumberFormat('pt-BR', {
+  style: 'currency',
+  currency: 'BRL',
+});
 
 export function formatProductPrice(product: Product): string {
-  return product.price === null
-    ? 'Valor: R$ ______'
-    : `Valor: ${new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' }).format(product.price)}`;
+  if (product.price === null) {
+    return 'Valor: R$ ______';
+  }
+
+  return `Valor: ${PRODUCT_PRICE_FORMATTER.format(product.price)}`;
 }
