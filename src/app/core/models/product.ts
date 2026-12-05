@@ -69,7 +69,7 @@ export const PRODUCTS = [
   },
   {
     id: 7,
-    name: 'Anjo Gabriel com vela LED',
+    name: 'Anjo Miguel com vela LED',
     category: 'Religiosos',
     description: 'Estátua de anjo sobre base decorativa com vela LED.',
     image: 'produtos/produto-07.png',
@@ -211,6 +211,22 @@ export const PRODUCTS = [
     description: 'Anjo decorativo sobre base personalizada com vela iluminada.',
     image: 'produtos/Anjo Gael com Vela Iluminada.png',
     price: 30,
+  },
+  {
+    id: 26,
+    name: 'Anjo Rafael com vela iluminada',
+    category: 'Religiosos',
+    description: 'Anjo decorativo com base personalizada com o nome Rafael e vela iluminada.',
+    image: 'produtos/Anjo Rafael.png',
+    price: 45,
+  },
+  {
+    id: 27,
+    name: 'Sagrada Família com árvore de Natal',
+    category: 'Natal',
+    description: 'Sagrada Família em bandeja vermelha com árvore de Natal e vela iluminada.',
+    image: 'produtos/Sagrada Família Com árvore de Natal.png',
+    price: 40,
   },
 ] as const satisfies readonly Product[];
 
